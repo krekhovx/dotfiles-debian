@@ -45,14 +45,14 @@ alias gxx='cd ~/.config/xfce4/xfconf/xfce-perchannel-xml'
 alias gp='cd /var/cache/pbuilder'
 alias tcd='cd $(mktemp -d)' # temporary directory for experiments
 
-alias m='cd ~/main'
-alias tos='cd ~/main/.trash && ls -A'
-alias tod='cd ~/main/self && vim todo/head'
+alias m='cd ~/git/github/private/main'
+alias tos='cd ~/git/github/private/main/.trash && ls -A'
+alias tod='cd ~/git/github/private/main/self && vim todo/head'
 
 alias gs='cd ~/git/salsa'
 alias gg='cd ~/git/github'
-alias gn='cd ~/git/github/krxnotes'
-alias gd='cd ~/git/github/krxnotes/cheat-sheets/debian'
+alias gn='cd ~/git/github/public/krxnotes'
+alias gd='cd ~/git/github/public/krxnotes/cheat-sheets/debian'
 
 # edit
 if [ -n "$EDITOR" ]; then
