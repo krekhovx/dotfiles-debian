@@ -51,8 +51,8 @@ alias tod='cd ~/git/github/private/main/self && vim todo/head'
 
 alias gs='cd ~/git/salsa'
 alias gg='cd ~/git/github'
-alias gn='cd ~/git/github/public/krxnotes'
-alias gd='cd ~/git/github/public/krxnotes/cheat-sheets/debian'
+alias gn='cd ~/git/github/public/notes'
+alias gd='cd ~/git/github/public/notes/cheat-sheets/debian'
 
 # edit
 if [ -n "$EDITOR" ]; then
